@@ -1,0 +1,88 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-workspace
+*.sublime-project
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+drone_system.db
+
+# Logs
+*.log
+logs/
+drone_system.log
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Proprietary ML components (excluded from public edition)
+weather_ai/inference/
+weather_ai/training/
+weather_ai/models/models/lstm_predictor.py
+weather_ai/models/models/rl_optimizer.py
+
+# OS
+.DS_Store
+Thumbs.db
+*.exe
+*.dll
+
+# Project specific
+/alembic/versions/
+/data/
+/reports/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.#*
+
+# IDE settings
+.editorconfig
+.flake8
+.pylintrc

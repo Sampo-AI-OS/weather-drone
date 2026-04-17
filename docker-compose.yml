@@ -1,0 +1,26 @@
+services:
+  # DRONE SERVICES
+  # Infra (Redis, Kafka, Zookeeper) is owned by the DRES stack (docker-compose in
+  # the DRES folder) to avoid port conflicts.  This compose file adds only the
+  # drone application services and a dedicated WebSocket bridge.
+
+  drone_kafka_producer:
+    build: .
+    image: drone:phase3
+    environment:
+      # Points at DRES Kafka & Redis on the host network
+      - KAFKA_BOOTSTRAP_SERVERS=localhost:9092
+      - REDIS_URL=redis://localhost:6379
+    network_mode: host
+
+  websocket_bridge:
+    build: .
+    image: drone:phase3
+    command: >
+      python -m uvicorn weather_ai.websocket_bridge:app
+      --host 0.0.0.0 --port 8010
+    environment:
+      - REDIS_URL=redis://localhost:6379
+    network_mode: host
+    ports:
+      - "8010:8010"

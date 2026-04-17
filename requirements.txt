@@ -1,0 +1,80 @@
+# High-Altitude Renewable Energy Drone System Requirements
+
+# Database ORM
+SQLAlchemy==2.0.23
+psycopg2-binary==2.9.9
+
+# Kafka Integration
+kafka-python==3.1.0
+
+# SQLite (included with Python, but explicitly listed)
+# sqlite3 (built-in)
+
+# Development Tools
+Alembic==1.12.1
+
+# Data Processing & Analysis
+pandas==2.1.3
+numpy==1.26.2
+
+# Web Framework (for future API implementation)
+FastAPI==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+
+# Data Validation
+marshmallow==3.20.1
+
+# Environment Management
+python-dotenv==1.0.0
+
+# Logging & Monitoring
+python-json-logger==2.0.7
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+
+# Machine Learning (for AI integration)
+scikit-learn==1.3.2
+TensorFlow==2.14.0
+# torch==2.1.0  # Uncomment if using PyTorch
+
+# Time-Series Analysis
+statsmodels==0.14.0
+scipy==1.11.4
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+requests==2.31.0
+
+# Satellite weather API client (Phase 3 – Open-Meteo integration)
+httpx==0.27.0
+
+# Monitoring (Phase 3)
+prometheus-client==0.20.0
+redis==5.0.1
+
+# Code Quality
+black==23.12.0
+flake8==6.1.0
+isort==5.13.2
+pylint==3.0.3
+
+# Documentation
+Sphinx==7.2.6
+sphinx-rtd-theme==2.0.0
+
+# Optional: PostGIS for geospatial queries
+# GeoAlchemy2==0.14.1
+# psycopg2-binary>=2.9.0
+
+# Optional: Caching & Performance
+# redis==5.0.1
+# hiredis==2.2.3
+
+# Optional: Task Queue
+# celery==5.3.4
+# flower==2.0.1

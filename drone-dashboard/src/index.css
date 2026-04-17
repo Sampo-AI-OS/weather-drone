@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-brand-900 text-slate-100 font-mono;
+  margin: 0;
+}
+
+/* Glowing border effect for live panels */
+.panel-live {
+  @apply border border-accent-cyan/30 rounded-xl bg-brand-800 p-4;
+  box-shadow: 0 0 12px rgba(6, 182, 212, 0.08);
+}
+
+.panel-warn {
+  @apply border border-accent-amber/40 rounded-xl bg-brand-800 p-4;
+  box-shadow: 0 0 12px rgba(245, 158, 11, 0.08);
+}
+
+.panel-danger {
+  @apply border border-accent-red/40 rounded-xl bg-brand-800 p-4;
+  box-shadow: 0 0 12px rgba(239, 68, 68, 0.1);
+}
+
+/* Status pill */
+.pill {
+  @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-medium;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { @apply bg-brand-400 rounded-full; }
